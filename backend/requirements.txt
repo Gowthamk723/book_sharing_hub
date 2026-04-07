@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+motor
+pydantic
+pydantic-settings
+email-validator
+PyJWT
+passlib[bcrypt]
+python-multipart
+cloudinary
